@@ -3,3 +3,10 @@ sarchile is a hobby project aiming to help technology enthusiasts quickly deploy
 It's based on Termux as interactor to Android system, with help of proot to call system for execution.
 
 Everything is done inside Termux app storage and root permission is not required so you can work without being afraid of destroying your phone.
+
+sarchile came up as an idea of replacement for [proot-distro](https://github.com/termux/proot-distro) and [TermuxArch](https://github.com/TermuxArch/TermuxArch).
+
+proot-distro is incredibly... slow because the base images aren't pure. They are bloated with preinstalled unnecessary packages, kernels(?) and patches(??). We had an [opened an issue](https://github.com/termux/proot-distro/issues/10) and the response from it's developer is very disappointing and rude.
+proot isn't that slow and we replaced images URLs in shell scripts to official ones, the results were incredibly satisfied us.
+
+TermuxArch, in the other hand is a bit messed up. Their documents aren't clear and codes/scripts are over complicated just for deploying Arch Linux in Termux.
