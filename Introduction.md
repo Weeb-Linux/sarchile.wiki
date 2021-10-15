@@ -1,6 +1,6 @@
 # sarchile
 
-**S**imple **Arch** Linux on mob**ile** is a hobby project aiming to help technology enthusiasts quickly deploy Arch Linux on their aarch64 Android phone.
+**S**imple **Arch** Linux on mob**ile** is a hobby project, consits of a set of scripts and images aiming to help technology enthusiasts quickly deploy Arch Linux on their aarch64 Android phone.
 
 It's based on Termux as interactor to Android system, with help of proot to call system for execution.
 
