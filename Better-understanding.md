@@ -1,4 +1,4 @@
-If you are new to sarchile and wonder how it really works. Well sarchile is like WSL of Windows, where:
+If you are new to sarchile and wonder how it really works. Then sarchile is like WSL of Windows, where:
 - proot and Termux is wsl.exe.
 - sarchile is a distro running under WSL.
 - Android and its kernel are Windows.
