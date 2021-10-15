@@ -1,12 +1,10 @@
 1. **We do not work with chroot, only proot.** We're already known about chroot (requires Android system is rooted) will bring better performance. But our time and effort are extremely limited to test and make sure it won't harm your device.
 
-2. **We are not making any distro based on Arch (for mobile)**.
+2. **We are not making any distro based on Arch (for mobile)**. sarchile is name of a set of method of scripts and techniques to deploy ArchLinux on Android devices.
 
-3. We started this project because we found [TermuxArch](https://github.com/TermuxArch/TermuxArch) is way too complicated to setup and the documents are non-sense to tell you what's going on.
+3. ~~We only work with aarch64 variant of Arch Linux (aka arm64, arm64-v8a) or simply, your Android system is running on an 64-bit ARM architecture processor.~~ We have planned to support other architectures on Android such as amd64 and aarch32, but **it will take a really long time**.
 
-4. We only work with aarch64 variant of Arch Linux (aka arm64, arm64-v8a) or simply, your Android system is running on an 64-bit ARM architecture processor.
-
-5. This project is in no way affiliated with Arch Linux team or any of its community. But we still seek for friendship and contribution from anyone. We also do not expect to bring this project to any of Arch Repository.
+5. This project is in no way affiliated with Arch Linux, ArchLinuxARM, Termux team or any of their community. But we still seek for friendship and contribution from anyone. We also do not expect to bring this project to Arch (user) repository nor Termux.
 
 6. "Should I read archwiki t.." -Yes, if you work with anything that is related to Arch Linux, you ~~should~~ must read the Arch Wiki.
 
