@@ -7,6 +7,7 @@
 * [[Development status]]
 * [[User support]]
 * [[Support developers]]
+* [[Credits]]
 
 **Getting started**
 * [[System requirements]]
