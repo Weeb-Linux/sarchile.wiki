@@ -1,6 +1,6 @@
 To quickly deploy sarchile and use Arch Linux ASAP. There are a few steps to do:
 
-Install Termux from F-Droid, not Google Play. You can install Termux from F-Droid without install F-Droid store: [Download APK file](https://f-droid.org/F-Droid.apk).
+Install Termux from F-Droid, not Google Play. You can download F-Droid store APK [here](https://f-droid.org/F-Droid.apk) or just grab Termux APK without install the F-Droid store [here (v0.117)](https://f-droid.org/repo/com.termux_117.apk).
 
 Execute this command on Termux (optional, but recommended):
 ```
