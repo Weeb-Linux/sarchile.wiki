@@ -1,6 +1,6 @@
 # sarchile
 
-**S**imple **Arch** Linux on mob**ile** is a hobby project, consits of a set of scripts and images aiming to help technology enthusiasts quickly deploy Arch Linux on their aarch64 Android phone.
+**S**imple **Arch** Linux on mob**ile** is a hobby project, a set of scripts and images aiming to help technology enthusiasts quickly deploy Arch Linux on their aarch64 Android phone.
 
 It's based on Termux as interactor to Android system, with help of proot to call system for execution.
 
@@ -8,7 +8,7 @@ Everything is done inside Termux app storage and root permission is not required
 
 sarchile came up as an idea of replacement for [proot-distro](https://github.com/termux/proot-distro) and [TermuxArch](https://github.com/TermuxArch/TermuxArch).
 
-proot-distro is incredibly... slow because the base images aren't pure. They are bloated with preinstalled unnecessary packages, kernels(?) and patches(??). We had an [opened an issue](https://github.com/termux/proot-distro/issues/10) and the response from it's developer is very disappointing and rude.
+proot-distro is incredibly... slow because the base images aren't pure. xeffyr bloated them with preinstalled unnecessary packages, kernels(?) and patches(??). We had [opened an issue](https://github.com/termux/proot-distro/issues/10) and responses from xeffyr was very rude and uncollaborative.
 proot isn't that slow and we replaced images URLs in shell scripts to official ones, the results were incredibly satisfied us.
 
-TermuxArch, in the other hand is a bit messed up. Their documents aren't clear and codes/scripts are over complicated just for deploying Arch Linux in Termux.
+TermuxArch, on the other hand is a bit messed up in many ways. Their documents aren't clear and codes/scripts are over complicated just for deploying Arch Linux in Termux.
