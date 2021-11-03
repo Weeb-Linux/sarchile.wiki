@@ -2,7 +2,7 @@ We would like to give huge thanks to people and communities, without whom sarchi
 
 Development:
 1. Arch Linux and Arch Linux ARM team.
-2. Termux team.
+2. Termux team for providing Android terminal environment and porting proot to Android.
 3. [nmilosev](https://github.com/nmilosev), his project [termux-fedora](https://github.com/nmilosev/termux-fedora) was the very first pieces of code and idea.
 4. [LineageOS](https://lineageos.org) for providing rock-solid base Android distribution for our development.
 
