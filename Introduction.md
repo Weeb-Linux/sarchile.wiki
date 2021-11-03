@@ -12,3 +12,5 @@ proot-distro is incredibly... slow because the base images aren't pure. xeffyr b
 proot isn't that slow and we replaced images URLs in shell scripts to official ones, the results were incredibly satisfied us.
 
 TermuxArch, on the other hand is a bit messed up in many ways. Their documents aren't clear and codes/scripts are over complicated just for deploying Arch Linux in Termux.
+
+We have also spotted another toolkit for deploying Linux container on Android (still non-root) with better performance and without Termux. We will get it on hand from early 2023.
