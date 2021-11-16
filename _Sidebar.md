@@ -17,8 +17,7 @@
 
 **Mastering**
 
-* [[Better understanding]]
-* [[FAQs]]
+* [[Better understanding and cautions]]
 * [[Contributing guides]]
 * [[Tips/Fun things to do]]
 * [[Bug report & Feature request]]
