@@ -1,4 +1,4 @@
-sarchile is now only support aarch64 CPU architecture, but aarch32 and amd64 support is planned.
+sarchile is now only support aarch64 CPU architecture, arm 32bit is available but it's very experimental and amd64 support is planned.
 
 There is no actual hardware or software minimal requirement to install sarchile. If your phone can install and work with Termux normally then you are pretty fine to go.
 
