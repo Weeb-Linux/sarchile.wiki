@@ -22,3 +22,8 @@ Start the sarchile installation:
 ```
 smgr install
 ```
+
+Alternatively, you can for sarchile to install 32bit version of ARM (tested with armv7 and arm8l) by append `--force32` flag:
+```
+smg install --force32
+```
